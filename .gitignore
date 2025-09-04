@@ -1,0 +1,50 @@
+# Compiled object files
+*.o
+*.obj
+
+# Compiled binary files
+*.exe
+*.out
+*.app
+
+# Debug / Release folders
+/debug/
+build/
+bin/
+out/
+
+# Precompiled headers
+*.gch
+*.pch
+
+# Temporary files
+*.log
+*.tmp
+*.temp
+*.swp
+
+# CMake build files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# CodeBlocks project files
+*.depend
+*.layout
+
+# VS Code settings
+.vscode/
+*.code-workspace
+
+# CLion / JetBrains IDE
+.idea/
+cmake-build-*/
+
+# macOS system files
+.DS_Store
+
+# Windows system files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
