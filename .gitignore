@@ -1,50 +1,9 @@
-# Compiled object files
-*.o
-*.obj
+# Ignore everything by default
+*
 
-# Compiled binary files
-*.exe
-*.out
-*.app
+# Allow only .cpp files
+!*.cpp
 
-# Debug / Release folders
-/debug/
-build/
-bin/
-out/
-
-# Precompiled headers
-*.gch
-*.pch
-
-# Temporary files
-*.log
-*.tmp
-*.temp
-*.swp
-
-# CMake build files
-CMakeFiles/
-CMakeCache.txt
-cmake_install.cmake
-Makefile
-
-# CodeBlocks project files
-*.depend
-*.layout
-
-# VS Code settings
-.vscode/
-*.code-workspace
-
-# CLion / JetBrains IDE
-.idea/
-cmake-build-*/
-
-# macOS system files
-.DS_Store
-
-# Windows system files
-Thumbs.db
-ehthumbs.db
-Desktop.ini
+# Also allow README and .gitignore itself
+!.gitignore
+!README.md
